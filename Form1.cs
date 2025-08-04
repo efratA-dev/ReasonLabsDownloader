@@ -48,6 +48,8 @@ namespace ReasonLabsDownloader
         private async void Form1_Load(object sender, EventArgs e)
         {
             await LoadAndFilterProducts(); // Go get the product list
+            MessageBox.Show("Form loaded!");
+
         }
 
         // Downloads product info from the internet and filters them
@@ -202,7 +204,7 @@ namespace ReasonLabsDownloader
             if (HasFileBeenDownloaded(fileName))
             {
                 MessageBox.Show($"The file '{title}' has already been downloaded to this PC.", "Already Downloaded", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                ExecuteFileAndOpenFolder(fullPath); // Just open it if already there
+               // ExecuteFileAndOpenFolder(fullPath); // Just open it if already there
                 return;
             }
 
